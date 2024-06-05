@@ -1,0 +1,1 @@
+Run sudo ./utils/novnc_proxy --vnc 127.0.0.1:(yourporthere) --listen localhost:(webserverport). Then click on vnc.html and you will launch the SkyHighSundae VNC webapp!
